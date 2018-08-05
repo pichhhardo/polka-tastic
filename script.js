@@ -12,6 +12,8 @@ function setup() {
   // 60 frames per second
   frameRate(60);
     
+  rect(10, 100, 500, 300);
+  
   ////////////////////////////////////////////////////////////////////////////////////////////////
   // Include your code here inside the setup() function
   // to draw some stuff once when the page loads.
