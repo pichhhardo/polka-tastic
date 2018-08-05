@@ -12,11 +12,7 @@ function setup() {
   // 60 frames per second
   frameRate(60);
   
-  fill(255, 204, 0);
-  ellipse(250, 250, 40, 40);//First two parameters affect position the other two affect the size.
   
-  fill(155, 254, 20);
-  ellipse(250, 290, 40, 40);
   
   ////////////////////////////////////////////////////////////////////////////////////////////////
   // Include your code here inside the setup() function
@@ -24,8 +20,17 @@ function setup() {
   ////////////////////////////////////////////////////////////////////////////////////////////////
   // *** YOUR CODE HERE: ***
 
+  fill(255, 204, 0);
+  ellipse(250, 250, 40, 40);//First two parameters affect position the other two affect the size.
+  
+  fill(155, 254, 20);
+  ellipse(250, 295, 40, 40);
 
+let squareWidth = 90;
+ellipse(400, 350, squareWidth, squareWidth);
 
+let xPos =30 yPos=30;
+rect(xPos, yPos, squareWidth, squareWidth);
   ////////////////////////////////////////////////////////////////////////////////////////////////
 }  // end of setup() function
 
