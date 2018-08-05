@@ -12,7 +12,7 @@ function setup() {
   // 60 frames per second
   frameRate(60);
     
-  rect(10, 100, 500, 300);
+  rect(10, 10, 480, 480);
   
   ////////////////////////////////////////////////////////////////////////////////////////////////
   // Include your code here inside the setup() function
