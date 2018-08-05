@@ -37,12 +37,12 @@ function draw() {
   // Example 1 -- You can save the random number to a variable, then use that variable in your shape!
 let randomNum1 = random(500);
   
-let squareWidth = 90;
+let squareWidth = 70;
 
 
 let Pos=100;
 fill(random(200),random(200),random(200));
-var a = rect(randomNum1, randomNum1, squareWidth, squareWidth);
+var a = rect(random(500), random(500), squareWidth, squareWidth);
   
   
   
