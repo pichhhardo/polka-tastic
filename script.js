@@ -39,10 +39,11 @@ let randomNum1 = random(500);
   
 let squareWidth = 70;
 
-
+clear();
 let Pos=100;
+
 fill(random(200),random(200),random(200));
-var a = rect(random(500), random(500), squareWidth, squareWidth);
+var a = rect(mouseX, mouseY, squareWidth, squareWidth);
   
   
   
