@@ -43,7 +43,7 @@ clear();
 let Pos=100;
 
 fill(random(200),random(200),random(200));
-var a = rect(mouseX, mouseY, squareWidth, squareWidth);
+var a = rect(mouseX, random(500), squareWidth, squareWidth);
   
   
   
