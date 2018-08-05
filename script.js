@@ -20,17 +20,9 @@ function setup() {
   ////////////////////////////////////////////////////////////////////////////////////////////////
   // *** YOUR CODE HERE: ***
 
-  fill(255, 204, 0);
-  ellipse(250, 250, 40, 40);//First two parameters affect position the other two affect the size.
+
+
   
-  fill(155, 254, 20);
-  ellipse(250, 295, 40, 40);
-
-let squareWidth = 90;
-ellipse(400, 350, squareWidth, squareWidth);
-
-let xPos =30 yPos=30;
-rect(xPos, yPos, squareWidth, squareWidth);
   ////////////////////////////////////////////////////////////////////////////////////////////////
 }  // end of setup() function
 
@@ -39,8 +31,18 @@ rect(xPos, yPos, squareWidth, squareWidth);
 
 // The code inside the draw function will run OVER AND OVER again
 function draw() {
-  
+   
+ 
 
+  // Example 1 -- You can save the random number to a variable, then use that variable in your shape!
+let randomNum1 = random(500);
+  
+let squareWidth = 90;
+
+
+let Pos=100;
+fill(random(200),random(200),random(200));
+var a = rect(randomNum1, randomNum1, squareWidth, squareWidth);
   
   
   
