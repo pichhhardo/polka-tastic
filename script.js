@@ -11,8 +11,12 @@ function setup() {
 
   // 60 frames per second
   frameRate(60);
-    
-  rect(10, 10, 480, 480);
+  
+  fill(255, 204, 0);
+  ellipse(250, 250, 40, 40);//First two parameters affect position the other two affect the size.
+  
+  fill(155, 254, 20);
+  ellipse(250, 290, 40, 40);
   
   ////////////////////////////////////////////////////////////////////////////////////////////////
   // Include your code here inside the setup() function
