@@ -2,7 +2,7 @@ console.log("if you see this message in the console, then we know this JavaScrip
 
 // The code inside the setup function will run ONLY ONCE when you open the web page
 function setup() {
-  
+  noCursor();
   // The createCanvas function creates a <canvas> element on the page after it loads, which lets us draw stuff!
   createCanvas(500, 500);
   
@@ -39,7 +39,7 @@ let randomNum1 = random(500);
   
 let squareWidth = 70;
 
-clear();
+//clear();
 let Pos=100;
 
 fill(random(200),random(200),random(200));
