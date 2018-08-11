@@ -1,5 +1,8 @@
 console.log("if you see this message in the console, then we know this JavaScript file is running!");
-
+//PRE-Loaaaaaad!
+function preload() {
+  myFont = loadFont('assets/AvenirNextLTPro-Demi.otf');
+}
 // The code inside the setup function will run ONLY ONCE when you open the web page
 function setup() {
   noCursor();
@@ -44,9 +47,9 @@ let squareWidth = 70;
 //clear();
 let Pos=100;
 noStroke();
-fill(random(100),random(2500),random(400),random(300));
+fill(0,random(2500),random(100),random(80));
 var a = ellipse(random(700), random(300), squareWidth, squareWidth);
-blend(1, 0, 0, 33, 100, 67, 0, 33, 100, LIGHTEST);
+
   
   
   
