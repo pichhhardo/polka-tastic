@@ -1,13 +1,13 @@
 console.log("if you see this message in the console, then we know this JavaScript file is running!");
 //PRE-Loaaaaaad!
-function preload() {
-  myFont = loadFont('assets/AvenirNextLTPro-Demi.otf');
-}
+
 // The code inside the setup function will run ONLY ONCE when you open the web page
 function setup() {
   noCursor();
   // The createCanvas function creates a <canvas> element on the page after it loads, which lets us draw stuff!
+  
   createCanvas(700, 250);
+  
   //line(0, 0, 0, 0);
   
   
@@ -50,7 +50,9 @@ noStroke();
 fill(0,random(2500),random(100),random(80));
 var a = ellipse(random(700), random(300), squareWidth, squareWidth);
 
-  
+   if (mouseIsPressed) { //If mouse is pressed will clear the screen
+    clear();
+  }
   
   
   
