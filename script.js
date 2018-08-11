@@ -5,8 +5,10 @@ function setup() {
   noCursor();
   // The createCanvas function creates a <canvas> element on the page after it loads, which lets us draw stuff!
   createCanvas(700, 250);
+  //line(0, 0, 0, 0);
   
-  // Fix for retina displays where clear() only clears the top left corner of the canvas)
+  
+  // Fix for retina displblend()ays where clear() only clears the top left corner of the canvas)
   pixelDensity(1);
 
   // 12 frames per second
@@ -41,9 +43,11 @@ let squareWidth = 70;
 
 //clear();
 let Pos=100;
-
-fill(random(100),random(2500),random(400));
+noStroke();
+fill(random(100),random(2500),random(400),random(300));
 var a = ellipse(random(700), random(300), squareWidth, squareWidth);
+blend(1, 0, 0, 33, 100, 67, 0, 33, 100, LIGHTEST);
+  
   
   
   
