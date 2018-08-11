@@ -47,14 +47,17 @@ let squareWidth = 40;
 //clear();
 let Pos=100;
 noStroke();
-fill(0,random(2500),random(100),random(80));
+//fill(0,random(2500),random(100),random(80));
 let a = ellipse(random(700), random(300), squareWidth, squareWidth);
 
    if (mouseIsPressed) { //If mouse is pressed will clear the screen
-     let a=fill(random(2500),random(0),random(10),random(80));
-     clear();
+     fill(random(300),random(0),random(100),random(80));
+     frameRate(100);
+     
+  } else {
+  fill(0,random(2500),random(100),random(80));
+    
   }
-  
   
   
 }  // end of draw() function
