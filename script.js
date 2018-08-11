@@ -42,16 +42,17 @@ function draw() {
   // Example 1 -- You can save the random number to a variable, then use that variable in your shape!
 let randomNum1 = random(500);
   
-let squareWidth = 70;
+let squareWidth = 40;
 
 //clear();
 let Pos=100;
 noStroke();
 fill(0,random(2500),random(100),random(80));
-var a = ellipse(random(700), random(300), squareWidth, squareWidth);
+let a = ellipse(random(700), random(300), squareWidth, squareWidth);
 
    if (mouseIsPressed) { //If mouse is pressed will clear the screen
-    clear();
+     let a=fill(random(2500),random(0),random(10),random(80));
+     clear();
   }
   
   
