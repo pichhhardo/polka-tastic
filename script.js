@@ -4,13 +4,13 @@ console.log("if you see this message in the console, then we know this JavaScrip
 function setup() {
   noCursor();
   // The createCanvas function creates a <canvas> element on the page after it loads, which lets us draw stuff!
-  createCanvas(500, 500);
+  createCanvas(700, 250);
   
   // Fix for retina displays where clear() only clears the top left corner of the canvas)
   pixelDensity(1);
 
-  // 60 frames per second
-  frameRate(60);
+  // 12 frames per second
+  frameRate(12);
   
   
   
@@ -42,8 +42,8 @@ let squareWidth = 70;
 //clear();
 let Pos=100;
 
-fill(random(200),random(200),random(200));
-var a = rect(mouseX, random(500), squareWidth, squareWidth);
+fill(random(100),random(2500),random(400));
+var a = ellipse(random(700), random(300), squareWidth, squareWidth);
   
   
   
