@@ -6,7 +6,7 @@ function setup() {
   noCursor();
   // The createCanvas function creates a <canvas> element on the page after it loads, which lets us draw stuff!
   
-  createCanvas(700, 250);
+  createCanvas(1080, 250);
   
   //line(0, 0, 0, 0);
   
@@ -48,7 +48,7 @@ let squareWidth = 40;
 let Pos=100;
 noStroke();
 //fill(0,random(2500),random(100),random(30));
-let a = ellipse(random(700), random(300), squareWidth, squareWidth);
+let a = ellipse(random(1080), random(300), squareWidth, squareWidth);
 
    if (mouseIsPressed) { //If mouse is pressed will clear the screen
      fill(random(700),random(0),random(100),random(400));
@@ -56,14 +56,19 @@ let a = ellipse(random(700), random(300), squareWidth, squareWidth);
      
   } else {
   fill(0,random(700),random(100),random(400));
+  frameRate(12);
     
   }
   
   
 }  // end of draw() function
 
-function keyPressed() {
-  if (value === "c") {
+function keyTyped() {
+
+  if (key === 'c') {
+    // Play the snare drum sound file
     clear();
+    
   }
+
   }
