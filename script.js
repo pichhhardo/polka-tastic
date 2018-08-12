@@ -16,7 +16,7 @@ function setup() {
 
   // 12 frames per second
   frameRate(12);
-  
+   document.getElementById("click").innerHTML="Click to interact";
   
   
   ////////////////////////////////////////////////////////////////////////////////////////////////
@@ -70,6 +70,5 @@ function keyTyped() {
     clear();
     
   }
-  var click = "Click";
-   print(click);
+ 
   }
