@@ -65,10 +65,11 @@ let a = ellipse(random(1080), random(300), squareWidth, squareWidth);
 
 function keyTyped() {
 
-  if (key === 'c') {
+  if (key === 'e') {
     // Play the snare drum sound file
     clear();
     
   }
-
+  var click = "Click";
+   print(click);
   }
