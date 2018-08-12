@@ -8,15 +8,16 @@ function setup() {
   
   createCanvas(1080, 250);
   
-  //line(0, 0, 0, 0);
+  
   
   
   // Fix for retina displblend()ays where clear() only clears the top left corner of the canvas)
   pixelDensity(1);
+  
 
   // 12 frames per second
   frameRate(12);
-   document.getElementById("click").innerHTML="Click to interact";
+   
   
   
   ////////////////////////////////////////////////////////////////////////////////////////////////
@@ -25,7 +26,7 @@ function setup() {
   ////////////////////////////////////////////////////////////////////////////////////////////////
   // *** YOUR CODE HERE: ***
 
-
+document.getElementById("click").innerHTML="Click to interact".style.position = "absolute";
 
   
   ////////////////////////////////////////////////////////////////////////////////////////////////
@@ -70,5 +71,8 @@ function keyTyped() {
     clear();
     
   }
- 
+   
   }
+
+
+
