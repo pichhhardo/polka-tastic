@@ -1,6 +1,5 @@
 body {
   margin: 0 auto;
-  width: 40em;
   font-size: 1.5em;
   font-family: 'Helvetica', sans-serif;
   padding: 1em;
@@ -9,6 +8,7 @@ body {
 
 canvas {
  border: 1px solid black;
+  height:600px;
 }
 
 h1 {
